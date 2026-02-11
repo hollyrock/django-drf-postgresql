@@ -2,8 +2,7 @@
 
 ## SUMMARY
 
-Skelton for making Django, DRF, and PostgreSQL develop environment.
-Adding reverse-proxy in docker-compose file will be needed for buildign Web Application
+This repository provides a robust and clean-architecture skeleton integrating Django (DRF), Vue.js, and PostgreSQL. It is optimized for developers seeking a containerized workflow to jumpstart full-stack projects.
 
 ## HOW TO RUN
 
